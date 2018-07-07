@@ -1,12 +1,12 @@
 
 
 # 目录
- * [Create Universal Framework](https://github.com/778477/blog/wiki/_new#create-universal-framework)
- * [Create Xcode Framework Project Template](https://github.com/778477/blog/wiki/_new#create-xcode-framework-template)
- * [TroubleShoot](https://github.com/778477/blog/wiki/_new#troubleshoot)
- * [Tips](https://github.com/778477/blog/wiki/_new#tips)
- * [Other](https://github.com/778477/blog/wiki/_new#other)
- * [Reference](https://github.com/778477/blog/wiki/_new#reference)
+ * [Create Universal Framework](https://github.com/778477/blog/wiki/Create-Univerasl-Framework#create-universal-framework)
+ * [Create Xcode Framework Project Template](https://github.com/778477/blog/wiki/Create-Univerasl-Framework#create-xcode-framework-template)
+ * [TroubleShoot](https://github.com/778477/blog/wiki/Create-Univerasl-Framework#troubleshoot)
+ * [Tips](https://github.com/778477/blog/wiki/Create-Univerasl-Framework#tips)
+ * [Other](https://github.com/778477/blog/wiki/Create-Univerasl-Framework#other)
+ * [Reference](https://github.com/778477/blog/wiki/Create-Univerasl-Framework#reference)
 
 
 
