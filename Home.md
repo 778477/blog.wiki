@@ -7,5 +7,4 @@ Welcome to the blog wiki!
 
 [静态编译依赖分析](https://github.com/778477/blog/wiki/%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%E4%BE%9D%E8%B5%96%E5%88%86%E6%9E%90)
 
-[单元测试]
-(https://github.com/778477/blog/wiki/%E5%88%9D%E8%AF%86%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95)
+[单元测试](https://github.com/778477/blog/wiki/%E5%88%9D%E8%AF%86%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95)
