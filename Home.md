@@ -19,6 +19,6 @@ Welcome to the blog wiki!
 [符号化](https://github.com/778477/blog/wiki/%E7%AC%A6%E5%8F%B7%E5%8C%96)
 
 
-## 算法
+## 算法&数据结构
 
 [并查集](https://github.com/778477/blog/wiki/Union-Find-Set)
