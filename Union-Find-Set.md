@@ -73,11 +73,9 @@ class UFS{
 针对连续相邻做合并，最后 最长连续序列长度就是 最大根节点的深度。
 注意使用`unordered_map`去重。 也符合题目要求的O(n)时间复杂度
 
-```
-68 / 68 test cases passed.
-Status: Accepted
-Runtime: 16 ms
 
+
+```C++
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
@@ -104,6 +102,11 @@ public:
 ```
 
 ### [130. Surrounded Regions](https://leetcode.com/problems/surrounded-regions/)
+根据题意，未和边界联通的`O`点将为被`X`填充。 因此是点到边界的连通性。 可以使用并查集做边界到点的合并，最终遍历查询`O`是否和边界连通。
+
+使用深搜或广搜也是可以的。
+
+**其实所有的并查集问题，都可以使用搜索来解决。 只是时间效率上未必最优**
 
 
 ### [200. Number of Islands](https://leetcode.com/problems/number-of-islands)
@@ -136,3 +139,4 @@ public:
 
 
 ### [952. Largest Component Size by Common Factor](https://leetcode.com/problems/largest-component-size-by-common-factor/)
+***
