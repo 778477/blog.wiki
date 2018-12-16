@@ -24,5 +24,6 @@ Welcome to the blog wiki!
 [并查集](https://github.com/778477/blog/wiki/Union-Find-Set)
 
 ## Leetcode Contest
-[contest 111](https://github.com/778477/blog/wiki/Leetcode-Contest-111)
-[contest 112]()
+* [Contest 111](https://github.com/778477/blog/wiki/Leetcode-Contest-111)
+
+* [Contest 112](https://github.com/778477/blog/wiki/Leetcode-Contest-112)
