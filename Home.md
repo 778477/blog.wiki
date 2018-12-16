@@ -22,3 +22,7 @@ Welcome to the blog wiki!
 ## 算法&数据结构
 
 [并查集](https://github.com/778477/blog/wiki/Union-Find-Set)
+
+## Leetcode Contest
+[contest 111](https://github.com/778477/blog/wiki/Leetcode-Contest-111)
+[contest 112]()
