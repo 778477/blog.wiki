@@ -1,5 +1,9 @@
 Welcome to the blog wiki!
 
+## 0. Crash
+[exit Crash](https://github.com/778477/blog/wiki/%E4%B8%80%E4%B8%AA%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84Crash)
+[serial deadlock]()
+
 ## 1. 调试技巧
 
 [LLDB - 符号断点查看入参的技巧](https://github.com/778477/blog/wiki/LLDB---%E7%AC%A6%E5%8F%B7%E6%96%AD%E7%82%B9%E7%9A%84%E6%8A%80%E5%B7%A7)
