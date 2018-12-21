@@ -1,8 +1,9 @@
 Welcome to the blog wiki!
 
 ## 0. Crash
-[exit Crash](https://github.com/778477/blog/wiki/%E4%B8%80%E4%B8%AA%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84Crash)
-[serial deadlock]()
+[Exit Crash](https://github.com/778477/blog/wiki/%E4%B8%80%E4%B8%AA%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84Crash)
+
+[Serial Queue Deadlock]()
 
 ## 1. 调试技巧
 
