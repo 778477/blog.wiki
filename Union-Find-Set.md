@@ -139,4 +139,66 @@ public:
 
 
 ### [952. Largest Component Size by Common Factor](https://leetcode.com/problems/largest-component-size-by-common-factor/)
-***
+
+### [959. Regions Cut By Slashes](https://leetcode.com/problems/regions-cut-by-slashes/description/)
+
+这题难点在于，你想不到这是一个并查集问题。甚至毫无头绪，不得不说这个题出得挺新颖的。 看下面的构图就明白了：
+
+![解构](https://i.loli.net/2018/12/20/5c1b3cfd6c7b9.jpg)
+
+一个单元格，内部按照`'/''\'`可以划分为4块区域，对应相邻的区域可以计算连通性。就是并查集问题了！
+```C++
+class Solution {
+public:
+    int find(vector<int>& parent, int p){
+        while(parent[p] != p){
+            p = parent[p];
+            parent[p] = parent[parent[p]];
+        }
+        return parent[p];
+    }
+    void merge(vector<int>& parent, int p, int q){
+        int a = find(parent, p);
+        int b = find(parent, q);
+        if(a == b) return;
+        parent[a] = b;
+    }
+    int regionsBySlashes(vector<string>& grid) {
+        int ans = 0;
+        vector<int> parent(grid.size()*grid.size()*4, 0);
+        iota(parent.begin(), parent.end(), 0);
+        
+        
+        for(auto i=0; i<grid.size(); ++i){
+            for(auto j=0;j<grid[i].length(); ++j){
+                
+                if(j + 1 < grid[i].length()){
+                    merge(parent, 4*(i*grid.size() + j) + 2, 4*(i*grid.size() + j + 1) + 0);
+                }
+                
+                if(i + 1 < grid.size()){
+                    merge(parent, 4*(i*grid.size() + j) + 3, 4*((i+1)*grid.size() + j) + 1);
+                }
+                
+                if(grid[i][j] == ' '){
+                    merge(parent, 4*(i*grid.size() + j) + 0, 4*(i*grid.size() + j) + 1);
+                    merge(parent, 4*(i*grid.size() + j) + 1, 4*(i*grid.size() + j) + 2);
+                    merge(parent, 4*(i*grid.size() + j) + 2, 4*(i*grid.size() + j) + 3);
+                } else if(grid[i][j] == '/'){
+                    merge(parent, 4*(i*grid.size() + j) + 0, 4*(i*grid.size() + j) + 1);
+                    merge(parent, 4*(i*grid.size() + j) + 2, 4*(i*grid.size() + j) + 3);
+                } else {
+                    merge(parent, 4*(i*grid.size() + j) + 1, 4*(i*grid.size() + j) + 2);
+                    merge(parent, 4*(i*grid.size() + j) + 0, 4*(i*grid.size() + j) + 3);
+                }
+            }
+        }
+        
+        for(auto i=0;i<parent.size();++i){
+            if(i == find(parent, i)) ++ans;
+        }
+        
+        return ans;
+    }
+};
+```
