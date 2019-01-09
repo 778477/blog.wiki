@@ -26,6 +26,8 @@ Welcome to the blog wiki!
 
 [并查集](https://github.com/778477/blog/wiki/Union-Find-Set)
 
+[树状DP](https://github.com/778477/blog/wiki/%E6%A0%91%E7%8A%B6DP)
+
 ## 5. Leetcode Contest
 * [Contest 111](https://github.com/778477/blog/wiki/Leetcode-Contest-111)
 
