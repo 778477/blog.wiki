@@ -19,6 +19,8 @@ Welcome to the blog wiki!
 
 [静态编译依赖分析](https://github.com/778477/blog/wiki/%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%E4%BE%9D%E8%B5%96%E5%88%86%E6%9E%90)
 
+[Analyze 静态扫描分析](https://github.com/778477/blog/wiki/%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%E5%88%86%E6%9E%90)
+
 [符号化](https://github.com/778477/blog/wiki/%E7%AC%A6%E5%8F%B7%E5%8C%96)
 
 
