@@ -23,10 +23,6 @@ TestFlight makes it easy to invite users to test your apps and collect valuable 
 不过，这个方案的前提是被灰度到的用户设备上安装了`TestFlight`。 不然，需要引导用户先下载`TestFlight`。
 
 
-[Automate your workflow with the App Store Connect API](https://developer.apple.com/app-store-connect/api/)
-
-
-
 
 ## 企业证书 内网发布
 
