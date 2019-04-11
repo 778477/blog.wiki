@@ -151,6 +151,24 @@ variant="normal"
 https://mp.weixin.qq.com/s/wV68OWGB3fiWc1hJW-o59g
 
 
+## 方式2 cocoapods-packager
+
+ `--exclude-deps`                                                  
+ > Exclude symbols from dependencies.
+
+
+` --no-mangle `
+> Do not mangle symbols of depedendant Pods.
+
+`--spec-sources`   
+
+> The sources to pull dependant pods from (defaults to https://github.com/CocoaPods/Specs.git)
+
+想要制作私有`repo`的`framework`，基本需要使用上面三个命令选项。
+
+这里有一个问题是：基于`pod package --exclude-deps --no-mangle`制作生成的`podspec`没有`dependeny`。运行`pod spec lint`会出现依赖符号找不到的问题。需要额外处理一下，修改生成的`podspec`
+
+如果不加入上面的命令选项，生成的`framework`是可以通过`lint`的。但如果你在工程中有重复引入`dependeny`，是会导致编译失败，提示有重复符号存在。
 
 
 
