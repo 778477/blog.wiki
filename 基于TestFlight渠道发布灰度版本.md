@@ -36,4 +36,5 @@ TestFlight makes it easy to invite users to test your apps and collect valuable 
 ## 其他
 
 >  [Download TestFlight on the App Store](https://itunes.apple.com/us/app/testflight/id899247664?mt=8)
+
 >  [App Store Connect API](https://developer.apple.com/documentation/appstoreconnectapi)
