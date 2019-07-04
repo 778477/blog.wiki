@@ -33,3 +33,8 @@ Welcome to the blog wiki!
  4.2 [树状DP](https://github.com/778477/blog/wiki/%E6%A0%91%E7%8A%B6DP)
 
  4.3 [单调队列](https://github.com/778477/blog/wiki/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97-&-%E5%8D%95%E8%B0%83%E6%A0%88)
+
+
+## 5. iOS 知识集
+
+ 5.1 [iOS 设备唯一标识符](https://github.com/778477/blog/wiki/iOS-%E8%AE%BE%E5%A4%87%E5%94%AF%E4%B8%80%E6%A0%87%E8%AF%86%E7%AC%A6)
