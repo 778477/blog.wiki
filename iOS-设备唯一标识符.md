@@ -32,7 +32,25 @@ Apple 认为这个行为违背了用户隐私。
 
 > Create a new autoreleased NSUUID with RFC 4122 version 4 random bytes
 
-4字节，32位的id。生成算法保证当下这个时空是唯一的
+从`rfc 4122`协议文档可知， 版本4的实现方式是随机数版本
+
+
+> Algorithms for Creating a UUID from Truly Random or
+ Pseudo-Random Numbers
+The version 4 UUID is meant for generating UUIDs from truly-random or
+ pseudo-random numbers.
+
+The algorithm is as follows:
+
+1. Set the two most significant bits (bits 6 and 7) of the
+ clock_seq_hi_and_reserved to zero and one, respectively.
+ 
+2. Set the four most significant bits (bits 12 through 15) of the
+ time_hi_and_version field to the 4-bit version number from
+ Section 4.1.3.
+
+3. Set all the other bits to randomly (or pseudo-randomly) chosen
+ values.
 
 不同App之间获得的`UIDevice.identifierForVendor`是不同的。重点在于`Vendor`，这个相对一个App而言可以唯一标识一台设备。但依赖这个多个App之间的数据互通是不行的。
 
