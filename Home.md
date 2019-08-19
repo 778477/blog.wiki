@@ -9,6 +9,8 @@ Welcome to the blog wiki!
 ## 1. 调试技巧
 
  1.1 [LLDB - 符号断点查看入参的技巧](https://github.com/778477/blog/wiki/LLDB---%E7%AC%A6%E5%8F%B7%E6%96%AD%E7%82%B9%E7%9A%84%E6%8A%80%E5%B7%A7)
+ 1.3 [二进制组件支持调试](https://github.com/778477/blog/wiki/%E4%BA%8C%E8%BF%9B%E5%88%B6%E7%BB%84%E4%BB%B6%E5%8C%96%E6%94%AF%E6%8C%81%E8%B0%83%E8%AF%95)
+
 
 ## 2. 单元测试
 
