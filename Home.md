@@ -37,6 +37,8 @@ Welcome to the blog wiki!
 
  4.3 [单调队列](https://github.com/778477/blog/wiki/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97-&-%E5%8D%95%E8%B0%83%E6%A0%88)
 
+ 4.4 [状态压缩DP](https://github.com/778477/blog/wiki/%E7%8A%B6%E6%80%81%E5%8E%8B%E7%BC%A9DP)
+
 
 ## 5. iOS 知识集
 
