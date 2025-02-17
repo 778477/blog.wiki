@@ -29,6 +29,7 @@ Welcome to the blog wiki!
 
  3.5 [TestFlight发布灰度](https://github.com/778477/blog/wiki/%E5%9F%BA%E4%BA%8ETestFlight%E6%B8%A0%E9%81%93%E5%8F%91%E5%B8%83%E7%81%B0%E5%BA%A6%E7%89%88%E6%9C%AC)
 
+ 3.6 [工程密钥管理](https://github.com/778477/blog/wiki/%E5%B7%A5%E7%A8%8B%E5%AF%86%E9%92%A5%E4%BF%A1%E6%81%AF%E7%AE%A1%E7%90%86)
 ## 4. 算法&数据结构
 
  4.1 [并查集](https://github.com/778477/blog/wiki/Union-Find-Set)
@@ -43,5 +44,3 @@ Welcome to the blog wiki!
 ## 5. iOS 知识集
 
  5.1 [iOS 设备唯一标识符](https://github.com/778477/blog/wiki/iOS-%E8%AE%BE%E5%A4%87%E5%94%AF%E4%B8%80%E6%A0%87%E8%AF%86%E7%AC%A6)
-
- 5.2 [工程密钥管理](https://github.com/778477/blog/wiki/%E5%B7%A5%E7%A8%8B%E5%AF%86%E9%92%A5%E4%BF%A1%E6%81%AF%E7%AE%A1%E7%90%86)
