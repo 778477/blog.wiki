@@ -43,3 +43,5 @@ Welcome to the blog wiki!
 ## 5. iOS 知识集
 
  5.1 [iOS 设备唯一标识符](https://github.com/778477/blog/wiki/iOS-%E8%AE%BE%E5%A4%87%E5%94%AF%E4%B8%80%E6%A0%87%E8%AF%86%E7%AC%A6)
+
+ 5.2 [工程密钥管理](https://github.com/778477/blog/wiki/%E5%B7%A5%E7%A8%8B%E5%AF%86%E9%92%A5%E4%BF%A1%E6%81%AF%E7%AE%A1%E7%90%86)
